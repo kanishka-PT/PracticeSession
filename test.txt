@@ -5,6 +5,6 @@ Now added the text -> git add -> git status
 
  -
 added new branch name as Page1
-added this para to new branch and add in same test.txt file  
+added this para to new branch and add in same test.txt file  after clicking on save 
 
 ==============================
