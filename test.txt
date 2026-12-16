@@ -1,0 +1,5 @@
+Hi, this is Practice 
+Added init , fetched status - it shows no commits 
+Now added the text -> git add -> git status 
+================================
+
